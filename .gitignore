@@ -1,0 +1,7 @@
+# Local release archives and development files
+*.zip
+node_modules/
+.DS_Store
+Thumbs.db
+.env
+.env.*
