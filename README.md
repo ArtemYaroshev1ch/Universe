@@ -6,7 +6,7 @@ I built Universe for myself. I wanted to click on a moving planet, follow it aro
 
 Clone the repository or extract the release ZIP, keep the files together and open [index.html](index.html) in a WebGL 2 browser. All rendering code and textures are local. Only the optional reference links need a connection.
 
-The complete English project prompt for Codex is in [AGENT.md](AGENT.md).
+The complete project prompt for Codex is in [AGENT.md](AGENT.md).
 
 ## Start exploring
 
